@@ -1,0 +1,58 @@
+[
+  {
+    "login": "user1",
+    "passwordHash": "m4dppKdClZotApjDb7cGI/LfrNqENiN98I2N/Vs3N0w\u003d",
+    "fullName": "Иванов И.И.",
+    "account": {
+      "accountNumber": "40817810099910000001",
+      "type": "Текущий",
+      "balance": 50800.0,
+      "ownerLogin": "user1",
+      "transactions": [
+        {
+          "id": "9c5e2f93-4047-408a-b942-cc3da9bb18cc",
+          "date": "2025-11-15T17:35:38.4729725",
+          "amount": -200.0,
+          "description": "Покупка",
+          "type": "WITHDRAW",
+          "status": "SUCCESS"
+        },
+        {
+          "id": "4d1b5e55-25b7-41d4-bb79-a86ceafed8d8",
+          "date": "2025-11-15T17:35:38.4719733",
+          "amount": 1000.0,
+          "description": "Зарплата",
+          "type": "DEPOSIT",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "role": "USER"
+  },
+  {
+    "login": "user2",
+    "passwordHash": "HUWY0ZSbR/fyERNLY57DIjjOcwhqg8L3RXE7PxL4F+U\u003d",
+    "fullName": "Петров П.П.",
+    "account": {
+      "accountNumber": "40817810099910000002",
+      "type": "Текущий",
+      "balance": 30000.0,
+      "ownerLogin": "user2",
+      "transactions": []
+    },
+    "role": "USER"
+  },
+  {
+    "login": "admin",
+    "passwordHash": "jGl25bVBBBW96Qi9Te4V37Fnqchz/Eu4qB9vKrRIqRg\u003d",
+    "fullName": "Админ А.А.",
+    "account": {
+      "accountNumber": "40817810099910000003",
+      "type": "Админ",
+      "balance": 100000.0,
+      "ownerLogin": "admin",
+      "transactions": []
+    },
+    "role": "ADMIN"
+  }
+]
